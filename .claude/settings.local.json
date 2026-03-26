@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python -:*)",
+      "Bash(perl /tmp/fix_socials.pl)",
+      "Bash(perl /tmp/fix_socials2.pl)"
+    ]
+  }
+}
